@@ -463,7 +463,7 @@ local function LootPatterns()
 end
 -- the item of an own loot line, or nil
 function ns.OwnLootItem(text)
-  if type(text) ~= "string" then return nil end
+  if type(text) ~= "string" or not ns.Usable(text) then return nil end -- (28.11.2026) secret strings must not be indexed
   for _, p in ipairs(LootPatterns()) do
     local link = text:match(p)
     if link then return tonumber(link:match("|Hitem:(%d+)")) end

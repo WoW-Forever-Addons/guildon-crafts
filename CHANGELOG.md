@@ -1,5 +1,10 @@
 # Changes
 
+## 1.3.9
+
+- **Data update:** recipes and learn levels from the latest sources (All The Things, ForeverDB 0.79.0) and from what our players recorded.
+- **Error on system messages fixed:** some system messages of the game arrive as protected text that addons must not read. Crafts & Recipes tried to read them for "has gone offline" and raised an error (Comm.lua:115). It now skips such messages, and loot messages of that kind as well.
+
 ## 1.3.8
 
 - **Cash on delivery switched off by the game:** since a recent WoW Forever client update the game can switch cash on delivery off for mail. Crafts & Recipes then leaves the C.O.D. button and amount alone and the bar says to settle the price with the wisher by trade, instead of sending the goods as if they were paid on delivery.
