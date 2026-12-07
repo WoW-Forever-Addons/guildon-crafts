@@ -1,5 +1,10 @@
 # Changes
 
+## 1.3.12
+
+- **Data update:** recipes, reagents and learn levels from the latest sources (All The Things, ForeverDB 0.89.0) and from what our players recorded.
+- **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).
+
 ## 1.3.11
 
 - **Data update:** recipes, reagents and learn levels from the latest sources (All The Things, ForeverDB 0.86.0) and from what our players recorded.
