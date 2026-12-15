@@ -1,5 +1,9 @@
 # Changes
 
+## 1.3.14
+
+- **Data update:** recipes, reagents and learn levels from the latest sources (All The Things of 15 December) and from what our players recorded.
+
 ## 1.3.13
 
 - **Data update:** recipes, reagents and learn levels from the latest sources (All The Things of 12 December, ForeverDB 0.90.1) and from what our players recorded.
