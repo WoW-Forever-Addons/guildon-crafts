@@ -38,6 +38,8 @@ local ITEMS = {
   -- DonCore (Libs\DonCore\Settings.lua minor 6, ns.LookOption after Settings:Attach in Core.lua), still on db.blizzLook
   -- (true/false). No onChange: Changed() below handles blizzLook for DonCore's window and the game's settings.
   ns.LookOption({ addon = "Guildon Crafts", category = "Guildon: Crafts & Recipes" }),
+  -- (01.01.2027) the note at the start of the game when a newer version is out (DonCore Settings 9, module Version)
+  ns.VersionOption({ addon = "Guildon Crafts" }),
   { key = "minimapButton", name = "Minimap button", tip = "Shows the Guildon button at the minimap. All Guildon parts share it." },
   { kind = "button", optKey = "button:resetWindow", name = "Reset window position", button = "Reset",
     tip = "Puts the Guildon Crafts window back in the middle of the screen at its first size.", onClick = function() if ns.ResetWindow then ns.ResetWindow() end end },

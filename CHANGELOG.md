@@ -1,5 +1,9 @@
 # Changes
 
+## 1.3.17
+
+- **Note about a newer version:** at the start of the game one line in the chat tells you when another player has a newer version of Guildon Crafts. A switch in the options turns it off.
+
 ## 1.3.16
 
 - **Data update:** recipes, reagents and learn levels from the latest sources (All The Things of 29 December, ForeverDB 0.95.0, game build 71619) and from what our players recorded.
